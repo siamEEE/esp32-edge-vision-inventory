@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this lab project, credit its contributors and separately cite the ElectroCom61 dataset."
+title: "ESP32 Edge Vision Inventory: TinyML and YOLO"
+type: software
+authors:
+  - given-names: Juhaer
+    family-names: Mahtab
+  - given-names: Sk Ahamed Multajham
+    family-names: Sakin
+  - given-names: Asif
+    family-names: Istiaque
+  - given-names: Rakib Al
+    family-names: Hasan
+  - given-names: Nazib Hasan
+    family-names: Tasin
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/siamEEE/esp32-edge-vision-inventory"

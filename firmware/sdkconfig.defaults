@@ -1,0 +1,8 @@
+# Defaults for the original N16R8 board; inspect on alternate hardware.
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+# UART0 defaults retained; if using native USB Serial/JTAG, set console in menuconfig.

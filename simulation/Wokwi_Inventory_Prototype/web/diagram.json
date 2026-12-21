@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "author": "Electronics Inventory Verification",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "flashSize": "16",
+        "psramSize": "8",
+        "psramType": "octal"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "next",
+      "top": 30,
+      "left": -210,
+      "attrs": {
+        "color": "blue",
+        "label": "NEXT",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "run",
+      "top": 130,
+      "left": -210,
+      "attrs": {
+        "color": "yellow",
+        "label": "INSPECT",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ok",
+      "top": 40,
+      "left": 200,
+      "attrs": {
+        "color": "green",
+        "label": "Accepted"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "warn",
+      "top": 145,
+      "left": 200,
+      "attrs": {
+        "color": "yellow",
+        "label": "Uncertain"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 88,
+      "left": 148,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 193,
+      "left": 148,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:4",
+      "next:1.r",
+      "blue",
+      []
+    ],
+    [
+      "next:2.r",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:5",
+      "run:1.r",
+      "gold",
+      []
+    ],
+    [
+      "run:2.r",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:6",
+      "r1:1",
+      "green",
+      []
+    ],
+    [
+      "r1:2",
+      "ok:A",
+      "green",
+      []
+    ],
+    [
+      "ok:C",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:7",
+      "r2:1",
+      "yellow",
+      []
+    ],
+    [
+      "r2:2",
+      "warn:A",
+      "yellow",
+      []
+    ],
+    [
+      "warn:C",
+      "esp:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "collapse": false,
+    "newline": "lf"
+  },
+  "dependencies": {}
+}

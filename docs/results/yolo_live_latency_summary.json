@@ -1,0 +1,8 @@
+{
+  "samples": 336,
+  "median_ms": 148.2575,
+  "p95_ms": 228.8335,
+  "min_ms": 70.142,
+  "max_ms": 425.057,
+  "measurement": "GPU prediction call from console log, not capture-to-result"
+}

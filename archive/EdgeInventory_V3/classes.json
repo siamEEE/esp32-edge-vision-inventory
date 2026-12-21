@@ -1,0 +1,29 @@
+{
+  "core": [
+    ["NO_BREADBOARD", "Empty inspection surface", "No board or component"],
+    ["EMPTY_BREADBOARD", "Empty breadboard", "Bare board; no components or jumpers"],
+    ["LED_OK", "LED circuit complete", "LED reference, all four parts present"],
+    ["LED_MISSING_RESISTOR", "LED circuit: missing resistor", "Remove only resistor"],
+    ["LED_MISSING_LED", "LED circuit: missing LED", "Remove only LED"],
+    ["LED_MISSING_GROUND", "LED circuit: missing return jumper", "Remove only black jumper"],
+    ["LED_MISSING_SUPPLY", "LED circuit: missing supply jumper", "Remove only red jumper"],
+    ["RC_OK", "RC circuit complete", "RC reference on opposite bank"],
+    ["RC_MISSING_RESISTOR", "RC circuit: missing resistor", "Remove only resistor"],
+    ["RC_MISSING_CAPACITOR", "RC circuit: missing capacitor", "Remove only capacitor"],
+    ["CERAMIC_CAPACITOR", "Ceramic capacitor", "One loose ceramic capacitor centered"],
+    ["IC_CHIP", "IC chip", "One loose DIP IC centered"],
+    ["RESISTOR", "Resistor", "One loose resistor centered"],
+    ["POTENTIOMETER", "Potentiometer", "One loose potentiometer centered"],
+    ["LED", "LED", "One loose LED centered"],
+    ["BUZZER", "Buzzer", "One loose buzzer centered"]
+  ],
+  "extra": [
+    ["OLED_MODULE", "OLED module", "One loose OLED module centered"],
+    ["VOLTAGE_REGULATOR", "Voltage regulator", "Known regulator specimen; not a part-number guarantee"],
+    ["CRYSTAL", "Crystal", "One loose crystal centered"],
+    ["JUMPER_WIRE", "Jumper wire", "One short jumper wire centered"],
+    ["HEADER_PINS", "Header pins", "One loose header strip centered"],
+    ["PROTOTYPE_BOARD", "Prototype board", "One loose perforated prototype board centered"],
+    ["ELECTROLYTIC_CAPACITOR", "Electrolytic capacitor", "One loose electrolytic capacitor centered"]
+  ]
+}

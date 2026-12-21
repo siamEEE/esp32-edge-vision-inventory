@@ -1,0 +1,4 @@
+ultralytics==8.4.216
+pyserial==3.5
+Pillow>=10,<13
+# Install CUDA-enabled torch/torchvision separately first (see docs/SETUP.md).

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+set(EDGE_MODE "camera" CACHE STRING "camera, gray, or color")
+set(EDGE_ARTIFACT_DIR "" CACHE PATH "Generated TinyML artifacts directory")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(esp32_edge_vision_inventory)

@@ -1,0 +1,100 @@
+ESP32-S3 | Visual inventory verification
+Wokwi functional prototype: recorded-output replay
+Gate: score >= 60%, top-two margin >= 12 percentage points
+
+=== RECORDED-SCORE CONTROLLER TEST ===
+
+--- Sample 1/5: Complete LED assembly ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: LED_OK
+  NO_BREADBOARD        0.8%
+  EMPTY_BREADBOARD     5.5%
+  LED_OK              89.1%
+  POTENTIOMETER        0.4%
+  LED                  3.5%
+  IC_CHIP              0.8%
+Top-1: LED_OK | score 89.1% | margin 83.6 points
+Decision: LED_OK
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+--- Sample 2/5: Potentiometer ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: POTENTIOMETER
+  NO_BREADBOARD        0.0%
+  EMPTY_BREADBOARD     1.6%
+  LED_OK               0.0%
+  POTENTIOMETER       91.8%
+  LED                  0.0%
+  IC_CHIP              6.6%
+Top-1: POTENTIOMETER | score 91.8% | margin 85.2 points
+Decision: POTENTIOMETER
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+--- Sample 3/5: Loose LED ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: LED
+  NO_BREADBOARD       23.1%
+  EMPTY_BREADBOARD    14.8%
+  LED_OK               8.2%
+  POTENTIOMETER        1.2%
+  LED                 42.6%
+  IC_CHIP              9.8%
+Top-1: LED | score 42.6% | margin 19.5 points
+Decision: UNCERTAIN (LED)
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+--- Sample 4/5: IC chip ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: IC_CHIP
+  NO_BREADBOARD        0.0%
+  EMPTY_BREADBOARD    10.6%
+  LED_OK               1.9%
+  POTENTIOMETER       41.8%
+  LED                  0.0%
+  IC_CHIP             45.7%
+Top-1: IC_CHIP | score 45.7% | margin 3.9 points
+Decision: UNCERTAIN (IC_CHIP)
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+--- Sample 5/5: Empty surface ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: NO_BREADBOARD
+  NO_BREADBOARD       52.3%
+  EMPTY_BREADBOARD     1.9%
+  LED_OK               0.8%
+  POTENTIOMETER        0.0%
+  LED                 44.1%
+  IC_CHIP              0.4%
+Top-1: NO_BREADBOARD | score 52.3% | margin 8.2 points
+Decision: UNCERTAIN (NO_BREADBOARD)
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+Policy checks: 5/5 PASS
+Accepted: 2 | Uncertain: 3
+Top-1 matches on these selected examples: 5/5
+Not a model accuracy benchmark; CNN scores were replayed.
+
+--- Sample 1/5: Complete LED assembly ---
+Input: recorded hardware CNN scores (replay)
+Actual scene label: LED_OK
+  NO_BREADBOARD        0.8%
+  EMPTY_BREADBOARD     5.5%
+  LED_OK              89.1%
+  POTENTIOMETER        0.4%
+  LED                  3.5%
+  IC_CHIP              0.8%
+Top-1: LED_OK | score 89.1% | margin 83.6 points
+Decision: LED_OK
+Top-1 comparison: MATCH
+Acceptance-policy check: PASS
+
+NEXT button or n = next scene and inspect
+INSPECT button or i = inspect selected scene
+a = run all policy checks
+
+HOST CHECK: 5 recorded cases + 3 boundary cases PASS.

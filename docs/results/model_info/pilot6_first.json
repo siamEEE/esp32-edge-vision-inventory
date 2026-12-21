@@ -1,0 +1,323 @@
+{
+  "labels": [
+    "NO_BREADBOARD",
+    "EMPTY_BREADBOARD",
+    "LED_OK",
+    "POTENTIOMETER",
+    "LED",
+    "IC_CHIP"
+  ],
+  "profile": "demo",
+  "counts": {
+    "train": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "val": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "test": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "input_shape": [
+    1,
+    96,
+    96,
+    1
+  ],
+  "parameters": 11870,
+  "model_bytes": 17488,
+  "input_scale": 0.003921568859368563,
+  "input_zero_point": -128,
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "operators": [
+    "CONV_2D",
+    "CONV_2D",
+    "CONV_2D",
+    "AVERAGE_POOL_2D",
+    "RESHAPE",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "SOFTMAX"
+  ],
+  "preprocessing": "VGA center x=80..559, y=0..479; 5x5 RGB arithmetic average floor / 255",
+  "split_policy": "Separate manually captured sessions; exact duplicate JPEG audit; same specimens possible.",
+  "fp32_val": {
+    "samples": 18,
+    "accuracy": 0.5,
+    "macro_f1": 0.4349206349206349,
+    "per_class_recall": {
+      "NO_BREADBOARD": 0.0,
+      "EMPTY_BREADBOARD": 0.0,
+      "LED_OK": 0.3333333333333333,
+      "POTENTIOMETER": 1.0,
+      "LED": 1.0,
+      "IC_CHIP": 0.6666666666666666
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "int8_val": {
+    "samples": 18,
+    "accuracy": 0.5,
+    "macro_f1": 0.4349206349206349,
+    "per_class_recall": {
+      "NO_BREADBOARD": 0.0,
+      "EMPTY_BREADBOARD": 0.0,
+      "LED_OK": 0.3333333333333333,
+      "POTENTIOMETER": 1.0,
+      "LED": 1.0,
+      "IC_CHIP": 0.6666666666666666
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "fp32_test": {
+    "samples": 18,
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.6095238095238095,
+    "per_class_recall": {
+      "NO_BREADBOARD": 0.0,
+      "EMPTY_BREADBOARD": 0.6666666666666666,
+      "LED_OK": 0.6666666666666666,
+      "POTENTIOMETER": 1.0,
+      "LED": 1.0,
+      "IC_CHIP": 0.6666666666666666
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "int8_test": {
+    "samples": 18,
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.6095238095238095,
+    "per_class_recall": {
+      "NO_BREADBOARD": 0.0,
+      "EMPTY_BREADBOARD": 0.6666666666666666,
+      "LED_OK": 0.6666666666666666,
+      "POTENTIOMETER": 1.0,
+      "LED": 1.0,
+      "IC_CHIP": 0.6666666666666666
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    ]
+  },
+  "golden_truth": "NO_BREADBOARD",
+  "golden_prediction": "LED",
+  "golden_output": [
+    -43,
+    -106,
+    -107,
+    -126,
+    -12,
+    -119
+  ]
+}

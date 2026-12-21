@@ -1,0 +1,76 @@
+{
+  "circuits": [
+    [
+      "LED_OK",
+      "Complete LED circuit",
+      "Assemble the full LED reference: red jumper, resistor, LED, black return jumper. All four visible."
+    ],
+    [
+      "LED_MISSING_RESISTOR",
+      "LED circuit — missing resistor",
+      "Remove ONLY the resistor; leave LED and both jumpers in the same positions."
+    ],
+    [
+      "LED_MISSING_LED",
+      "LED circuit — missing LED",
+      "Restore resistor, remove ONLY the LED; keep both jumpers."
+    ],
+    [
+      "LED_MISSING_GROUND",
+      "LED circuit — missing ground jumper",
+      "Restore LED, remove ONLY the black return jumper. No live power."
+    ],
+    [
+      "RC_OK",
+      "Complete RC circuit",
+      "Assemble RC reference with resistor, electrolytic capacitor and both jumpers. No live power."
+    ]
+  ],
+  "components": [
+    [
+      "NO_BREADBOARD",
+      "Empty surface / no breadboard",
+      "No component, circuit or breadboard. Capture the same background with varied framing/light."
+    ],
+    [
+      "EMPTY_BREADBOARD",
+      "Empty breadboard",
+      "Bare board, no wires or parts; use the same orientation and crop as circuit classes."
+    ],
+    [
+      "RESISTOR",
+      "Resistor",
+      "One loose resistor. Keep its body and leads visible, use a close focused view."
+    ],
+    [
+      "IC_CHIP",
+      "IC chip",
+      "One loose DIP IC; vary angle and distance while keeping pins visible."
+    ],
+    [
+      "LED",
+      "LED",
+      "One loose LED. Keep body and leads clearly visible; use a close focused view."
+    ],
+    [
+      "POTENTIOMETER",
+      "Potentiometer",
+      "One loose potentiometer, varied angles; keep three terminals and body visible."
+    ],
+    [
+      "SEVEN_SEGMENT_DISPLAY",
+      "7-segment display",
+      "One loose 7-segment display, front/angled view with clear housing; no circuit board."
+    ],
+    [
+      "PROTOTYPE_BOARD",
+      "Prototype board",
+      "One loose perforated prototyping board. Keep its hole pattern and edges visible; not a solderless breadboard."
+    ],
+    [
+      "ELECTROLYTIC_CAPACITOR",
+      "470 µF electrolytic capacitor",
+      "One loose large 470 µF capacitor, the specimen used for YOLO; body and leads visible. Cannot verify capacitance electrically."
+    ]
+  ]
+}
