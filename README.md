@@ -26,21 +26,7 @@ Developed for EEE4103 (Microprocessor & Embedded Systems), American Internationa
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A[OV2640 VGA JPEG] --> B[ESP32-S3 camera firmware and PSRAM]
-    B --> C[JPEG decode and center ROI]
-    C --> D[96 x 96 INT8 features]
-    D --> E[TFLite Micro CNN]
-    E --> F[Class scores and timings]
-    F --> G[USB serial frame protocol]
-    B --> G
-    G --> H[PC browser CNN dashboard]
-    G --> I[PC GPU YOLO11n]
-    I --> J[Bounding boxes and counts]
-    J --> K[PC browser YOLO dashboard]
-    I -. optional API workflow .-> L[Remote server / AWS]
-```
+![ESP32 edge classification and host YOLO detection paths](docs/images/system-architecture.svg)
 
 The original firmware invokes the CNN before transmitting the JPEG in both dashboard modes. The rebuilt repository also offers a **new camera-only build** that omits the CNN for YOLO and collection. This build option is a reproducibility convenience, not a measured historical result. The two models are not a single automatically routing hybrid model and mAP is not directly comparable to classification accuracy.
 
