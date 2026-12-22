@@ -6,20 +6,7 @@
 
 The OV2640 supplies VGA JPEG frames through the camera driver to a PSRAM buffer. The ESP32-S3 performs native camera handling and, in gray/color firmware modes, real embedded CNN inference. FreeRTOS schedules a camera task (priority 5, requested stack 12,288 bytes). The recovered implementation discards a stale frame before taking a new one, checks the VGA dimensions and JPEG marker, and returns the frame buffer after use. It has one frame buffer, a 15 MHz XCLK, JPEG quality 12 and nominal 800 ms delay between loop iterations. The laptop receives the serial stream. Its embedded dashboard displays the MCU output and an approximate input preview. Its YOLO dashboard instead runs object detection on the received JPEG locally on the GPU.
 
-```mermaid
-flowchart LR
-    A[Camera JPEG] --> B[PSRAM]
-    B --> C[Decode RGB888]
-    C --> D[Crop and 5x5 average]
-    D --> E[Quantized input]
-    E --> F[TFLite Micro]
-    F --> G[Scores and decision]
-    B --> H[Serial frame]
-    G --> H
-    H --> I[Embedded dashboard]
-    H --> J[YOLO GPU]
-    J --> K[Detection dashboard]
-```
+![ESP32 edge classification and host YOLO detection paths](images/system-architecture.svg)
 
 The optional camera-only scaffold skips C–G. The firmware sends ASCII hex JPEG lines, sequence and length markers, and the model timings/scores if present. The receiver checks length, sequence and JPEG framing before publication. In a traditional UART configuration ASCII hex doubles the payload and contributes transport latency. Native USB Serial/JTAG need not obey the nominal UART line speed.
 
