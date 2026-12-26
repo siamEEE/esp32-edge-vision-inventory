@@ -2,7 +2,7 @@
 
 [Back to README](../README.md) | [Architecture](ARCHITECTURE.md)
 
-These results are from the completed lab project, not a new experiment run during repository packaging. Original weights were not recovered. The live class demo succeeded using YOLO, as reported by the project team. TinyML was exercised separately in development.
+These results are from the completed lab project, not a new experiment run during repository packaging. Original weights were not recovered. The live class demo succeeded using YOLO, as reported by the developer. TinyML was exercised separately in development.
 
 ## YOLO extended run
 
