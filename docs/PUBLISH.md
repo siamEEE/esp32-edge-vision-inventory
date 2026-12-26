@@ -15,6 +15,6 @@ gh repo create siamEEE/esp32-edge-vision-inventory --public --source . --remote 
 gh repo view --web
 ```
 
-If `gh` is not installed, use `winget install --id GitHub.cli --exact` and reopen the terminal. Follow the browser authentication instructions. Confirm the intended account and the contributors' consent to publish the original code and camera dataset under the specified licenses. This is public, so do not commit unredacted Wi-Fi credentials, student IDs, private papers or unpublished conference development. The original datasets are ordinary individual files, not giant archives; no Git LFS is needed for the packaged files.
+If `gh` is not installed, use `winget install --id GitHub.cli --exact` and reopen the terminal. Follow the browser authentication instructions. Confirm the intended account and the author's authorization to publish the original code and camera dataset under the specified licenses. This is public, so do not commit unredacted Wi-Fi credentials, student IDs, private papers or unpublished conference development. The original datasets are ordinary individual files, not giant archives; no Git LFS is needed for the packaged files.
 
 After publishing, edit the repository About topics (suggested: esp32-s3, tinyml, tensorflow-lite-micro, yolov11, computer-vision, esp-idf, embedded-systems, object-detection). If the repository is under another owner or name, update the clone URLs in README, SETUP and CITATION.cff. Do not remove third-party attribution.
