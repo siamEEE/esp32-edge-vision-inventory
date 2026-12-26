@@ -116,7 +116,7 @@ tools/              Artifact and dataset validation helpers
 
 Original code: [MIT License](LICENSE). [NOTICE](NOTICE.md) explains the third-party license boundaries. ElectroCom61 and the original camera captures are separately attributed under CC BY 4.0. Ultralytics' AGPL-3.0 or commercial-license terms remain relevant to the combined application and models. Original MIT licensing does not override those terms. See [ElectroCom61 attribution](datasets/electrocom61/ATTRIBUTION.md) and [CITATION.cff](CITATION.cff).
 
-**Contributors:** Juhaer Mahtab, Sk Ahamed Multajham Sakin, Asif Istiaque, Rakib Al Hasan and Nazib Hasan Tasin. Department of Electrical and Electronic Engineering, American International University-Bangladesh.
+**Author and developer:** Juhaer Mahtab ([@siamEEE](https://github.com/siamEEE)). Department of Electrical and Electronic Engineering, American International University-Bangladesh.
 
 ## Validation status
 
